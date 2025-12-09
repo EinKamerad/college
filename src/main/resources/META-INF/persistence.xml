@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<persistence version="2.1" xmlns="http://xmlns.jcp.org/xml/ns/persistence" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/persistence http://xmlns.jcp.org/xml/ns/persistence/persistence_2_1.xsd">
+  <persistence-unit name="com.kittens_spaceport_jar_1.0-SNAPSHOTPU" transaction-type="RESOURCE_LOCAL">
+    <provider>org.eclipse.persistence.jpa.PersistenceProvider</provider>
+    <class>com.kittens.entity.SaleItems</class>
+    <class>com.kittens.entity.Sales</class>
+    <class>com.kittens.entity.Directors</class>
+    <class>com.kittens.entity.WarehouseWorkers</class>
+    <class>com.kittens.entity.Components</class>
+    <class>com.kittens.entity.CustomerDetails</class>
+    <class>com.kittens.entity.RegularCustomers</class>
+    <class>com.kittens.entity.WriteOffs</class>
+    <class>com.kittens.entity.Sellers</class>
+    <class>com.kittens.entity.Processors</class>
+    <class>com.kittens.entity.Users</class>
+    <class>com.kittens.entity.InsuranceChecks</class>
+    <class>com.kittens.entity.MemoryModules</class>
+    <class>com.kittens.entity.GraphicsCards</class>
+    <class>com.kittens.entity.Suppliers</class>
+    <properties>
+      <property name="javax.persistence.jdbc.url" value="jdbc:mariadb://localhost:3306/componentstore_new"/>
+      <property name="javax.persistence.jdbc.user" value="root"/>
+      <property name="javax.persistence.jdbc.driver" value="org.mariadb.jdbc.Driver"/>
+      <property name="javax.persistence.jdbc.password" value="1234"/>
+      <property name="javax.persistence.schema-generation.database.action" value="create"/>
+      <property name="eclipselink.target-database" value="org.eclipse.persistence.platform.database.MySQLPlatform"/>
+      <property name="eclipselink.sequence.default" value=""/>
+    </properties>
+  </persistence-unit>
+</persistence>
